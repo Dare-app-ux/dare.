@@ -1,0 +1,22 @@
+{
+  "name": "dare.",
+  "short_name": "dare.",
+  "description": "Développement personnel — un défi par jour, une vidéo comme preuve",
+  "start_url": "/app.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0a0a0f",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%230a0a0f'/><text x='256' y='340' font-family='serif' font-size='280' font-style='italic' text-anchor='middle' fill='%23e8ff47'>d</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "health", "fitness"],
+  "lang": "fr-FR",
+  "dir": "ltr"
+}
